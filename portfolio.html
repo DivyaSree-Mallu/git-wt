@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio of Divya Sree</title>
+    <style>
+        /* General Body Styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header and Navigation */
+.header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 2rem;
+}
+
+.logo {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    margin: 0;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f0c451;
+}
+
+/* Hero Section */
+.hero-section {
+    background: #555 url('background-image.jpg') no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+    padding: 4rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+.hero-image-container {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-top: 2rem;
+    border: 5px solid #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* General Section Styles */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 2rem;
+}
+
+.section {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: #333;
+    border-bottom: 2px solid #f0c451;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.section-text {
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+/* Project Section */
+.project-item {
+    margin-bottom: 1.5rem;
+}
+
+.project-title {
+    font-size: 1.5rem;
+    color: #555;
+    margin-bottom: 0.5rem;
+}
+
+.project-description {
+    margin-bottom: 1rem;
+}
+
+.project-tools ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+/* Skills Section */
+.skills-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.skills-list li {
+    background-color: #eee;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Contact Section */
+.contact-list {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-list li {
+    margin-bottom: 0.5rem;
+}
+
+.contact-link {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contact-link:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+}
+    </style>
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <h1 class="logo">Divya Sree</h1>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h2 class="hero-title">FrontEnd Java Developer</h2>
+                <p class="hero-subtitle">B.Tech student at Mohan Babu University</p>
+            </div>
+            <div class="hero-image-container">
+                <img src="divya.png" alt="Divya Sree" class="profile-image">
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <h3 class="section-title">About Me</h3>
+            <p class="section-text">I'm a third-year B.Tech student specializing in Computer Science (Data Science) at Mohan Babu University. My passion lies in building intuitive and efficient web applications. I have hands-on experience in **Java Full Stack development** and frontend technologies like **HTML, CSS, JavaScript, and React**. I am also actively strengthening my **Data Structures and Algorithms** skills to enhance my problem-solving abilities. My goal is to kickstart my career at a reputed MNC where I can contribute meaningfully, learn from real-world challenges, and grow as a well-rounded software developer. I'm always eager to collaborate, build, and explore new technologies.</p>
+        </section>
+
+        <section id="projects" class="section">
+            <h3 class="section-title">Projects</h3>
+            <div class="project-item">
+                <h4 class="project-title">BitCoin Evaluation</h4>
+                <p class="project-description">The Bitcoin Evaluation project provides a comprehensive analysis of the Bitcoin cryptocurrency. As a decentralized digital currency, Bitcoin has gained significant attention in recent years, and this project evaluates its features, benefits, and limitations. Through this project, we aim to gain a deeper understanding of Bitcoin's functionality, security, and potential applications.</p>
+                <div class="project-tools">
+                    <p><strong>Tools:</strong></p>
+                    <ul>
+                        <li>SQL and NoSQL databases</li>
+                        <li>Blockchain platforms</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <h3 class="section-title">Skills</h3>
+            <ul class="skills-list">
+                <li>HTML/CSS/JS</li>
+                <li>React</li>
+                <li>Problem Solving</li>
+                <li>Communication Skills</li>
+                <li>SQL</li>
+                <li>Java Full Stack</li>
+                <li>Data Structures & Algorithms</li>
+            </ul>
+        </section>
+
+        <section id="contact" class="section">
+            <h3 class="section-title">Contact Me</h3>
+            <ul class="contact-list">
+                <li><strong>Email:</strong> <a href="mailto:malludivyasree@gmail.com" class="contact-link">malludivyasree@gmail.com</a></li>
+                <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/divya-sree-mallu-b6b427293" target="_blank" class="contact-link">linkedin.com/in/divya-sree-mallu-b6b427293</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Divya Sree. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
